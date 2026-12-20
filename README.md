@@ -2,7 +2,7 @@
 
 暗号資産Bot戦略の条件を整理し、実装相談に使える構造化プロンプトを生成する、バックエンド不要のモバイル向けPWAです。
 
-**スマホで開く：** https://terminushiro.github.io/crypto-bot-simulator-pwa/
+**スマホで開く：** https://nox-hiroto.github.io/crypto-bot-simulator-pwa/
 
 以前の公開先（strategy_creation-）はこのリポジトリにまとめました。
 
